@@ -1,4 +1,4 @@
-依然是通过配置 OkhttpClient，框架中提供了一个 HttpsUtils 类
+依然是通过配置 OkhttpClient，框架中提供了一个 [HttpsUtils][0] 类
 
  - 设置可访问所有 https 站点
 ```java
@@ -30,3 +30,5 @@ OkHttpClient okHttpClient = new OkHttpClient.Builder()
         .build();
 OkHttpUtils.initClient(okHttpClient);
 ```
+
+ [0]: https://github.com/aa65535/okhttputils/blob/master/src/main/java/utils/okhttp/https/HttpsUtils.java

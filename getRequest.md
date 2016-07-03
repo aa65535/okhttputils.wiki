@@ -1,7 +1,7 @@
 ```java
 GetRequest getRequest = OkHttpUtils.get()
         .url("http://www.solidot.org/story") // 设置 URL
-        .addParam("sid", 48793) // 添加请求参数
+        .addParam("sid", 48793) // 添加请求参数, 作为 URL 的一部分
         .callback(new StringCallback() { // 设置 callback
             @Override
             public void onError(Call call, Exception e) {

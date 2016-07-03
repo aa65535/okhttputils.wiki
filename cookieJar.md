@@ -2,6 +2,7 @@
 ```java
 okHttpClient = new OkHttpClient.Builder()
         .cookieJar(new CookieJarImpl(new MemoryCookieStore())) // 将 Cookie 保存在内存
+        //其他配置
         .build();
 OkHttpUtils.initClient(okHttpClient);
 ```

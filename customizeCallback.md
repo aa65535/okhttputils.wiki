@@ -106,15 +106,18 @@ OkHttpUtils.get()
 ```java
 // 对于所有请求都统一返回如下形式的项目来说, 写一个 ResultCallback 可以简化处理
 public class Result<T> {
-    public int success;
-    public int status;
-    public String message;
-    public T info;
+    private int success;
+    private int status;
+    private String message;
+    private T info;
+    // getter setter 方法省略
 }
 
 public abstract class ResultCallback<T> extends GsonCallback<Result<T>> {
     @Override
     protected Type getType() {
+        // 如果是 extends GsonCallback<Result<User>> 这种形式,
+        // 则写成 return $Gson$Types.newParameterizedTypeWithOwner(null, Result.class, User.class);
         return $Gson$Types.newParameterizedTypeWithOwner(null, Result.class, getSuperclassTypeParameter(getClass()));
     }
 

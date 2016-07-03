@@ -44,3 +44,4 @@ OkHttpClient okHttpClient = new OkHttpClient.Builder()
         .build();
 OkHttpUtils.initClient(okHttpClient);
 ```
+学习关于 `OkHttp Interceptor` 的知识，请到 [OkHttp Interceptors](https://github.com/square/okhttp/wiki/Interceptors).

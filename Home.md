@@ -1,3 +1,5 @@
+注意: 此 Wiki 基于 2.x.x 版本编写, 部分内容不适用于 1.x.x 版本.
+
  - 配置
    - [配置 OkhttpClient](https://github.com/aa65535/okhttputils/wiki/initClient)
    - [配置 Cookie/Session](https://github.com/aa65535/okhttputils/wiki/cookieJar)

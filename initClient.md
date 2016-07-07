@@ -1,8 +1,6 @@
 默认情况下，将使用如下的 OkhttpClient 对象
 ```java
-okHttpClient = new OkHttpClient.Builder()
-        .cookieJar(new CookieJarImpl(new MemoryCookieStore())) // 启用内存 Cookie
-        .build();
+okHttpClient = new OkHttpClient.Builder().build();
 ```
 如果你有任何配置，可以使用 `OkHttpUtils.initClient(okHttpClient)` 方法进行设置.  
 注意: `initClient()` 方法只能在 `OkHttpUtils.getInstance()` 方法调用之前执行, 切只能调用一次.  
@@ -14,8 +12,8 @@ public class App extends Application {
     public void onCreate() {
         super.onCreate();
         OkHttpClient okHttpClient = new OkHttpClient.Builder()
-                .cookieJar(new CookieJarImpl(new MemoryCookieStore()))
-                .connectTimeout(30, TimeUnit.SECONDS)
+                .cookieJar(new CookieJarImpl(new MemoryCookieStore())) // 启用内存 Cookie
+                .connectTimeout(30, TimeUnit.SECONDS) // 连接超时 30s
                 .build();
         OkHttpUtils.initClient(okHttpClient);
     }

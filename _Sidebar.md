@@ -8,7 +8,7 @@
    - [POST String](https://github.com/aa65535/okhttputils/wiki/postStringRequest)
    - [POST File](https://github.com/aa65535/okhttputils/wiki/postFileRequest)
    - [HEAD 请求](https://github.com/aa65535/okhttputils/wiki/headRequest)
-   - [DELETE、PUT、PATCH 请求](https://github.com/aa65535/okhttputils/wiki/otherBuilder)
+   - [DELETE、PUT、PATCH](https://github.com/aa65535/okhttputils/wiki/otherBuilder)
    - [取消请求](https://github.com/aa65535/okhttputils/wiki/cancelRequest)
  - 其他
    - [自定义 CallBack](https://github.com/aa65535/okhttputils/wiki/customizeCallback)

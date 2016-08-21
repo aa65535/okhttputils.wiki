@@ -150,7 +150,7 @@ OkHttpUtils.post()
         .execute();
 
 OkHttpUtils.get()
-        .url("url")
+        .url(url)
         .callback(new ResultCallback<List<City>>() {
             @Override
             public void onRequestFinish(List<City> cities) {

@@ -1,7 +1,8 @@
 ```java
 OkHttpUtils.postString()
         .url(url)
-        .content(content) // 待 POST 的字符串内容
+        .content(json) // 待 POST 的字符串内容
+        .mediaType(MediaType.parse("application/json; charset=utf-8"))
         .callback(new StringCallback() {
             @Override
             public void onError(Call call, Exception e) {

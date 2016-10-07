@@ -5,6 +5,7 @@
 HttpsUtils.SSLParams sslParams = HttpsUtils.getSSLParams(null, null, null);
 OkHttpClient okHttpClient = new OkHttpClient.Builder()
         .sslSocketFactory(sslParams.sslSocketFactory, sslParams.trustManager)
+        .hostnameVerifier(new UnSafeHostnameVerifier())
         //其他配置
         .build();
 OkHttpUtils.initClient(okHttpClient);
@@ -15,6 +16,7 @@ InputStream[] certificates = new InputStream[]{new FileInputStream("filePath")};
 HttpsUtils.SSLParams sslParams = HttpsUtils.getSSLParams(certificates, null, null);
 OkHttpClient okHttpClient = new OkHttpClient.Builder()
         .sslSocketFactory(sslParams.sslSocketFactory, sslParams.trustManager)
+        .hostnameVerifier(new UnSafeHostnameVerifier())
         //其他配置
         .build();
 OkHttpUtils.initClient(okHttpClient);
@@ -26,6 +28,7 @@ InputStream bksFile = new FileInputStream(bksFilePath);
 HttpsUtils.SSLParams sslParams = HttpsUtils.getSSLParams(certificates, bksFile, bksPassword);
 OkHttpClient okHttpClient = new OkHttpClient.Builder()
         .sslSocketFactory(sslParams.sslSocketFactory, sslParams.trustManager)
+        .hostnameVerifier(new UnSafeHostnameVerifier())
         //其他配置
         .build();
 OkHttpUtils.initClient(okHttpClient);

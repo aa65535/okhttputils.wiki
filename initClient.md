@@ -3,7 +3,7 @@
 okHttpClient = new OkHttpClient.Builder().build();
 ```
 如果你有任何配置，可以使用 `OkHttpUtils.initClient(okHttpClient)` 方法进行设置.  
-注意: `initClient()` 方法只能在 `OkHttpUtils.getInstance()` 方法调用之前执行, 切只能调用一次.  
+注意: `initClient()` 方法只能在 `OkHttpUtils.getInstance()` 方法调用之前执行, 且只能调用一次.  
 
 例如在 Android 的 Application 中初始化:
 ```java

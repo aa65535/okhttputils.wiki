@@ -15,5 +15,5 @@ GetRequest getRequest = OkHttpUtils.get()
         })
         .build();
 getRequest.execute(); // 执行异步请求
-getRequest.newBuilder().addParam("sid", 48799).build().execute(); // 更改请求参数后再次执行
+getRequest.newBuilder().setParam("sid", 48799).build().execute(); // 更改请求参数后再次执行
 ```

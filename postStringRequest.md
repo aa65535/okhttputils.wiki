@@ -2,7 +2,7 @@
 OkHttpUtils.postString()
         .url(url)
         .content(json) // 待 POST 的字符串内容
-        .mediaType(MediaType.parse("application/json; charset=utf-8"))
+        .mediaType(OkHttpBuilder.MEDIA_TYPE_JSON)
         .callback(new StringCallback() {
             @Override
             public void onError(Call call, Exception e) {

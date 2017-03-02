@@ -91,7 +91,7 @@ OkHttpUtils.post()
         .execute();
 
 OkHttpUtils.get()
-        .url("url")
+        .url(url)
         .callback(new GsonCallback<List<City>>() {
             @Override
             public void onResponse(List<City> cities) {
@@ -109,7 +109,7 @@ public class Result<T> {
     private int success;
     private int status;
     private String message;
-    private T info;
+    private T data;
     // getter setter 方法省略
 }
 
@@ -124,7 +124,7 @@ public abstract class ResultCallback<T> extends GsonCallback<Result<T>> {
     @Override
     public void onResponse(Result<T> result) {
         if (1 == result.getStatus())
-            onRequestFinish(result.getInfo());
+            onRequestFinish(result.getData());
         else
             onFailure(result.getStatus(), result.getMessage());
     }

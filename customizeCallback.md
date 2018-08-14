@@ -7,7 +7,7 @@
 public abstract class UserCallback extends Callback<User> {
     @Override
     public User parseNetworkResponse(Response response) throws Exception {
-        return new Gson().fromJson(response.body().string(), User.class);
+        return new Gson().fromJson(response.body().charStream(), User.class);
     }
 }
 
